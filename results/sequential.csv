@@ -1,0 +1,23 @@
+mode,case,clip,expected,transcript,actual,status,correct,replans,cached,endpoint_ms,plan_ms,dispatch_ms,response_ms,onset_ms,frames,ocr_runs,replaced
+sequential,Stable layout,slt_click_network,network,click network,network,ready,1,0,0,374.73,131.3,11.07,517.1,1337.1,2,1,0
+sequential,Stable layout,slt_click_printer,printer,click printer,printer,ready,1,0,0,317.55,61.92,11.02,390.49,1210.49,4,2,0
+sequential,Stable layout,slt_click_storage,storage,click storage,storage,ready,1,0,0,323.5,94.0,12.88,430.38,1310.38,6,3,0
+sequential,Stable layout,slt_click_camera,camera,click camera,camera,ready,1,0,0,304.75,79.38,10.57,394.7,1154.7,8,4,0
+sequential,Stable layout,slt_click_audio,audio,click audio,audio,ready,1,0,0,289.74,47.25,7.55,344.55,1144.55,10,5,0
+sequential,Stable layout,slt_click_display,display,click display,display,ready,1,0,0,312.57,137.29,9.72,459.59,1459.59,12,6,0
+sequential,Correction,slt_click_network_no_click_printer,printer,click network no click printer,printer,ready,1,0,0,322.85,83.6,5.35,411.8,2291.8,14,7,0
+sequential,Correction,slt_click_storage_no_click_camera,camera,click storage no click camera,camera,ready,1,0,0,357.45,69.14,7.93,434.52,2334.52,16,8,0
+sequential,Moving target,slt_click_audio,audio,click audio,audio,ready,1,1,0,305.78,126.88,4.6,437.26,1237.26,19,10,0
+sequential,Moving target,slt_click_network,network,click network,network,ready,1,1,0,296.78,126.16,9.26,432.2,1252.2,22,12,0
+sequential,Cancel,slt_cancel,cancel,cancel,,cancelled,1,0,0,286.65,,,287.06,907.06,22,12,0
+sequential,Stable layout,rms_click_network,network,click network,network,ready,1,0,0,290.12,47.56,5.7,343.37,1163.37,24,13,0
+sequential,Stable layout,rms_click_printer,printer,click printer,printer,ready,1,0,0,301.49,639.46,7.81,948.76,1708.76,26,14,0
+sequential,Stable layout,rms_click_storage,storage,click storage,storage,ready,1,0,0,291.01,57.28,7.72,356.01,1116.01,28,15,0
+sequential,Stable layout,rms_click_camera,camera,click camera,camera,ready,1,0,0,331.68,113.09,11.52,456.29,1316.29,30,16,0
+sequential,Stable layout,rms_click_audio,audio,click audio,audio,ready,1,0,0,295.25,70.51,8.7,374.46,1214.46,32,17,0
+sequential,Stable layout,rms_click_display,display,click display,display,ready,1,0,0,284.05,61.1,7.44,352.59,1132.59,34,18,0
+sequential,Correction,rms_click_network_no_click_printer,printer,click network no click printer,printer,ready,1,0,0,358.77,65.14,6.5,430.41,2190.41,36,19,0
+sequential,Correction,rms_click_storage_no_click_camera,camera,click storage no click camera,camera,ready,1,0,0,341.86,74.4,5.05,421.32,2341.32,38,20,0
+sequential,Moving target,rms_click_audio,audio,click audio,audio,ready,1,1,0,306.97,175.7,14.59,497.26,1337.26,41,22,0
+sequential,Moving target,rms_click_network,network,click network,network,ready,1,1,0,310.71,135.77,10.07,456.55,1276.55,44,24,0
+sequential,Cancel,rms_cancel,cancel,cancel,,cancelled,1,0,0,286.1,,,286.29,846.29,44,24,0

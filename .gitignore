@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.ruff_cache/
+*.mp4
+!demo/Relay-Demo.mp4
+.env
+*.docx
+*.pdf
+*.eml
+*.zip
